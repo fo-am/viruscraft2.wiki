@@ -1,6 +1,7 @@
 # How to set up the robot virus
 
-Parts
+## Parts
+
 * 10 robotic triangles (with cables)
 * 2 backup robot triangles
 * 10 blank triangles
