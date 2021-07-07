@@ -2,6 +2,7 @@
 
 Parts
 * 10 robotic triangles (with cables)
+* 2 backup robot triangles
 * 10 blank triangles
 * Base and 'core'
 * Raspberry Pi Zero
@@ -15,6 +16,14 @@ Parts
 ## Basic setup
 
 ![](https://raw.githubusercontent.com/fo-am/viruscraft2/main/docs/schematic1.png)
+
+## Wiring diagram including the capsid triangles
+
+![](https://raw.githubusercontent.com/fo-am/viruscraft2/main/docs/capsid-schematic.png)
+
+The 10 triangles are split into two groups that connect via the two plugs - this helps with the voltages, but isn't absolutely required - e.g. if one side has 6 and the other 4 it should still work fine. 
+
+The system is designed to distribute the current 5 shapes on the game virus across the 10 robot triangles. It should work with one or two not operational, but won't be able to show the virus properly with less than 5 triangles working. It should also work with more than 10.
 
 ## Turning on
 
