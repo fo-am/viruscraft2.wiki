@@ -55,25 +55,36 @@ This happens when it can't read the sensor properly, unplug and re-plug in the b
 
 ### Sensor box flashes intermittently, or doesn't activate at all
 
-This can happen if there is dust on the clear acrylic window in the box lid, try clearing it. Some false positives will still happen due to reflections or lighting conditions occasionally (the sensor measures light reflecting from a small laser). 
+This can happen if there is dust on the clear acrylic window in the box lid, try clearing it. Some false positives will still happen due to reflections or lighting conditions occasionally. 
 
-### Shapes in robot triangle jam
+### No triangles move on the virus (or half don't)
 
-If the shapes are getting stuck in one of the triangles, you may need to bend the wire linkage to free more space around the wooden dowels that move up and down. Also the mechanism has been oiled, but this may need to be done again after some time.
+Do the sensors still flash when you move your hands over them?
+* Yes: This indicates a problem between the Pi and the virus
+   - Check the cable where it connects to two first triangles
+   - Switch the main cable for a spare
+* No: This indicates a problem with the power
+   - Check the 6V power connection is plugged in.
+   - Check the cable where it connects to the Pi
 
 ### Shapes in one triangle don't move at all
 
-If one triangle is not responding: 
+If one triangle is not responding/never moves: 
 
 1. Check the connector to the printed circuit board 
 2. Try replacing the cable with a spare
 
-### No triangles move at all - or half don't 
+### The sensors detect hand hovering, but are not read by the game
 
-Do the sensors still flash when you move your hands over them?
-* Yes: This indicates a problem between the Pi and the virus - most probably the cable is not connected properly - try switching it for a spare.
-* No: Check the 6V power connection is working.
+This indicates a problem with the serial communication:
 
+1. Check the internet is still connected on the screen device.
+1. Reboot the Pi.
+2. Check that none of the connectors for the triangle circuit boards are the wrong way around.
+
+### Shapes in robot triangle jam
+
+If the shapes are getting stuck in one of the triangles, you may need to bend the wire linkage to free more space around the wooden dowels that move up and down. Also the mechanism has been oiled, but this may need to be done again after some time.
 
 ## Logging in to the Pi
 
