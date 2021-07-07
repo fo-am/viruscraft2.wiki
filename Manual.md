@@ -38,10 +38,16 @@ You can just unplug everything, but doing that means there is a very small chanc
 
 This happens when it can't read the sensor properly, unplug and re-plug in the box and it should pick it up again.
 
-
 ## Logging in to the Pi
 
+It's possible to log into the Pi over ssh, handy to debug things with more detail.
 
+1. Connect to the viruscraft wifi as above
+2. Type `ssh pi@viruscraft.wlan` in a terminal
+3. Password is 'robotcapsid'
+4. One example thing you can check is if all triangles and sensors are connected correctly to the Pi with `i2cdetect -y 1`
+
+...
 
 
 
