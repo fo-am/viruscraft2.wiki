@@ -49,9 +49,31 @@ You can just unplug everything, but doing that means there is a very small chanc
 
 ## Troubleshooting
 
-### Sensor box flashing
+### Sensor box flashing continuously
 
-This happens when it can't read the sensor properly, unplug and re-plug in the box and it should pick it up again.
+This happens when it can't read the sensor properly, unplug and re-plug in the box and it should pick it up again. If not, check under the lid and make sure the cable is plugged into the sensor properly which is mounted in the lid.
+
+### Sensor box flashes intermittently, or doesn't activate at all
+
+This can happen if there is dust on the clear acrylic window in the box lid, try clearing it. Some false positives will still happen due to reflections or lighting conditions occasionally (the sensor measures light reflecting from a small laser). 
+
+### Shapes in robot triangle jam
+
+If the shapes are getting stuck in one of the triangles, you may need to bend the wire linkage to free more space around the wooden dowels that move up and down. Also the mechanism has been oiled, but this may need to be done again after some time.
+
+### Shapes in one triangle don't move at all
+
+If one triangle is not responding: 
+
+1. Check the connector to the printed circuit board 
+2. Try replacing the cable with a spare
+
+### No triangles move at all - or half don't 
+
+Do the sensors still flash when you move your hands over them?
+* Yes: This indicates a problem between the Pi and the virus - most probably the cable is not connected properly - try switching it for a spare.
+* No: Check the 6V power connection is working.
+
 
 ## Logging in to the Pi
 
