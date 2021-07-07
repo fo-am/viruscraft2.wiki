@@ -22,6 +22,8 @@ Once the virus is built and working, all you should need to do is plug both the 
 
 ## Wiring diagram including the capsid triangles
 
+The plugs and sockets only work in one direction (the colours on the cables should match) where they plug into a circuit board it's possible to get them the wrong way around, so this is explained in the diagram. Nothing will go wrong if they are plugged in the wrong way around, it just won't work until it's fixed.
+
 ![](https://raw.githubusercontent.com/fo-am/viruscraft2/main/docs/capsid-schematic.png)
 
 The 10 triangles are split into two groups that connect via the two plugs - this helps with the voltages, but isn't absolutely required - e.g. if one side has 6 and the other 4 it should still work fine. 
