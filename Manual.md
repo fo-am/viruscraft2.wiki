@@ -5,8 +5,9 @@ Parts
 * 2 backup robot triangles
 * 10 blank triangles
 * Base and 'core'
-* Raspberry Pi Zero
+* Raspberry Pi Zero (with sdcard plugged in)
 * Extra circuit board for Raspberry Pi
+* Spare Pi Zero, sdcard and circuit board
 * Raspberry Pi connector cable
 * 6V Power brick
 * 5V Raspberry Pi Power supply
