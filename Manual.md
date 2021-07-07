@@ -16,6 +16,8 @@ Parts
 
 ## Basic setup
 
+Once the virus is built and working, all you should need to do is plug both the power supplies in and connect the sensors. This manual describes the full setup for completeness. 
+
 ![](https://raw.githubusercontent.com/fo-am/viruscraft2/main/docs/schematic1.png)
 
 ## Wiring diagram including the capsid triangles
